@@ -40,11 +40,13 @@ node cli.js namafile.mdr
 ## Kamus Bahasa
 
 ### Deklarasi Variabel
+
 - `badha` → let (variabel bisa diubah)
 - `ngangguy` → var (variabel bisa diubah)
 - `tetep` / `konce` → const (variabel konstan)
 
 ### Kondisional
+
 - `mon` → if
 - `tape` → else
 - `tape mon` → else if
@@ -53,11 +55,13 @@ node cli.js namafile.mdr
 - `biasana` / `laenna` → default
 
 ### Fungsi
+
 - `angguy` → function
 - `pabeli` → return
 - `nyetak` / `pa'berri'en` → console.log
 
 ### Perulangan
+
 - `saterossa` → while
 - `bitong` → for
 - `jijji'i` → for...of
@@ -65,12 +69,14 @@ node cli.js namafile.mdr
 - `terros` → continue
 
 ### Nilai Boolean & Null
+
 - `bhendher` → true
 - `sala` → false
 - `kosong` → null
 - `tade'` → undefined
 
 ### Operator Perbandingan
+
 - `paddhang` → === (sama persis)
 - `pada bi` → == (sama dengan)
 - `ta' paddhang` → !== (tidak sama persis)
@@ -79,11 +85,13 @@ node cli.js namafile.mdr
 - `korang dhari` → < (kurang dari)
 
 ### Operator Logika
+
 - `sareng` → && (dan)
 - `tabe` → || (atau)
 - `tak` → ! (tidak/bukan)
 
 ### Exception Handling
+
 - `coba` → try
 - `tangkep` → catch
 - `pokokna` → finally
@@ -218,13 +226,13 @@ angguy isPrima(num) {
   mon (num korang dhari 2) {
     pabeli sala
   }
-  
+
   bitong (badha i = 2; i * i lebbi dhari num tabe i * i paddhang num; i = i + 1) {
     mon (num % i paddhang 0) {
       pabeli sala
     }
   }
-  
+
   pabeli bhendher
 }
 
@@ -243,23 +251,25 @@ mon (isPrima(cekPrima)) {
 
 ## Fitur
 
-✅ Deklarasi variabel (let, var, const)
-✅ Tipe data: number, string, boolean, null, undefined
-✅ Array dan Object literal
-✅ Operator aritmatika (+, -, *, /, %)
-✅ Operator perbandingan (===, ==, !==, !=, >, <)
-✅ Operator logika (&&, ||, !)
-✅ Kondisional (if, else if, else)
-✅ Switch-case statement
-✅ Perulangan (while, for, for...of)
-✅ Break dan continue
-✅ Fungsi dan return
-✅ Exception handling (try-catch-finally, throw)
-✅ Member access (object.property)
-✅ Array access (array[index])
-✅ Function calls
-✅ Komentar (//)
-✅ String escaping
+| Fitur                  | Keterangan                                           |
+| ---------------------- | ---------------------------------------------------- | --- | --- |
+| Deklarasi variabel     | badha / ngangguy / tetep / konce (let / var / const) |
+| Tipe data              | number, string, boolean, null, undefined             |
+| Array & Object literal | Array: [..], Object: {..}                            |
+| Operator aritmatika    | +, -, \*, /, %                                       |
+| Operator perbandingan  | ===, ==, !==, !=, >, <                               |
+| Operator logika        | &&,                                                  |     | , ! |
+| Kondisional            | mon / tape / tape mon (if / else if / else)          |
+| Switch-case            | gante / bila / biasana (switch / case / default)     |
+| Perulangan             | saterossa, bitong, jijji'i (while, for, for...of)    |
+| Break & Continue       | ambu (break), terros (continue)                      |
+| Fungsi & return        | angguy (function), pabeli (return)                   |
+| Exception handling     | coba / tangkep / pokokna, ontallaghi (throw)         |
+| Member access          | object.property                                      |
+| Array access           | array[index]                                         |
+| Function calls         | namaFungsi(arg1, arg2)                               |
+| Komentar               | // komentar satu baris                               |
+| String escaping        | Gunakan escape sequence dalam string (mis. \" \\n)   |
 
 ## Struktur Proyek
 
@@ -320,4 +330,4 @@ Terima kasih kepada komunitas Madura dan semua yang mendukung pelestarian bahasa
 
 ---
 
-**Madura Lang** - Ngoding pake basa Madura! 🚀
+**Madura Lang** - Ngoding angguy bhasa Madura Kanak! 🚀
