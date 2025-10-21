@@ -1,7 +1,7 @@
 {
   "name": "madura-lang",
-  "version": "1.0.0",
-  "description": "Bahasa pemrograman esoterik berbasis Bahasa Madura - Ngoding pake basa Madura!",
+  "version": "1.0.1",
+  "description": "Bahasa pemrograman esoterik berbasis Bahasa Madura - Ngoding angguy bhasa Madura Kanak!",
   "main": "cli.js",
   "type": "module",
   "bin": {
