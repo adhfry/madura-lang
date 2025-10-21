@@ -252,13 +252,13 @@ mon (isPrima(cekPrima)) {
 ## Fitur
 
 | Fitur                  | Keterangan                                           |
-| ---------------------- | ---------------------------------------------------- | --- | --- |
+| ---------------------- | ---------------------------------------------------- | 
 | Deklarasi variabel     | badha / ngangguy / tetep / konce (let / var / const) |
 | Tipe data              | number, string, boolean, null, undefined             |
 | Array & Object literal | Array: [..], Object: {..}                            |
 | Operator aritmatika    | +, -, \*, /, %                                       |
 | Operator perbandingan  | ===, ==, !==, !=, >, <                               |
-| Operator logika        | &&,                                                  |     | , ! |
+| Operator logika        | &&,                                                  |
 | Kondisional            | mon / tape / tape mon (if / else if / else)          |
 | Switch-case            | gante / bila / biasana (switch / case / default)     |
 | Perulangan             | saterossa, bitong, jijji'i (while, for, for...of)    |
