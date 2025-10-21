@@ -8,7 +8,7 @@ Madura Lang adalah bahasa pemrograman yang terinspirasi dari Bahasa Madura, baha
 
 ## Instalasi
 
-### Dari NPM (setelah dipublish)
+### Dari NPM 
 
 ```bash
 npm install -g madura-lang
@@ -17,7 +17,7 @@ npm install -g madura-lang
 ### Dari Source
 
 ```bash
-git clone https://github.com/your-username/madura-lang.git
+git clone https://github.com/adhfry/madura-lang.git
 cd madura-lang
 npm install
 npm link
