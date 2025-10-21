@@ -24,7 +24,7 @@ try {
 const args = process.argv.slice(2);
 
 // Show help
-if (args.length === 0 || args[0] === '--help' || args[0] === '-h') {
+if (args.length === 0 || args[0] === "--help" || args[0] === "-h") {
   console.log(`
 ╔═══════════════════════════════════════════════════════╗
 ║            MADURA LANG - CLI Tool v1.0.0              ║
@@ -53,7 +53,7 @@ if (args.length === 0 || args[0] === '--help' || args[0] === '-h') {
    contoh-game.mdr          - Game tebak angka
 
 🌐 REPOSITORY:
-   https://github.com/your-username/madura-lang
+   https://github.com/adhfry/madura-lang
 
 📦 NPM:
    npm install -g madura-lang
@@ -63,24 +63,23 @@ if (args.length === 0 || args[0] === '--help' || args[0] === '-h') {
    --version, -v    - Tampilkan versi
 
 Terima kasih sudah menggunakan Madura Lang! 🚀
-Ngoding pake basa Madura! 🌴
+Ngoding angguy bhasa Madura Kanak! 🌴
 `);
   process.exit(0);
 }
 
 // Show version
-if (args[0] === '--version' || args[0] === '-v') {
-  console.log('Madura Lang v1.0.0');
+if (args[0] === "--version" || args[0] === "-v") {
+  console.log("Madura Lang v1.0.0");
   process.exit(0);
 }
-
 
 const namaFile = args[0];
 
 // Baca dan jalankan kode dari file .mdr
 try {
   const kode = fs.readFileSync(namaFile, "utf-8");
-  
+
   try {
     const ast = parser.parse(kode);
     jalankan(ast);
@@ -88,13 +87,17 @@ try {
     console.error(`\n❌ Kasalahan Parse (Syntax Error):`);
     console.error(parseErr.message);
     if (parseErr.location) {
-      console.error(`Baris ${parseErr.location.start.line}, kolom ${parseErr.location.start.column}`);
+      console.error(
+        `Baris ${parseErr.location.start.line}, kolom ${parseErr.location.start.column}`
+      );
     }
     process.exit(1);
   }
 } catch (err) {
-  if (err.code === 'ENOENT') {
-    console.error(`\n❌ Kasalahan: File "${namaFile}" tade' (tidak ditemukan)!`);
+  if (err.code === "ENOENT") {
+    console.error(
+      `\n❌ Kasalahan: File "${namaFile}" tade' (tidak ditemukan)!`
+    );
   } else {
     console.error(`\n❌ Kasalahan: ${err.message}`);
   }

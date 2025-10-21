@@ -15,27 +15,29 @@ Hanya ada **1 hal WAJIB** yang perlu diperbaiki sebelum publish.
 **File:** `package.json` (baris 33-40)
 
 **Ganti ini:**
+
 ```json
 "repository": {
   "type": "git",
-  "url": "https://github.com/your-username/madura-lang.git"
+  "url": "https://github.com/adhfry/madura-lang.git"
 },
 "bugs": {
-  "url": "https://github.com/your-username/madura-lang/issues"
+  "url": "https://github.com/adhfry/madura-lang/issues"
 },
-"homepage": "https://github.com/your-username/madura-lang#readme"
+"homepage": "https://github.com/adhfry/madura-lang#readme"
 ```
 
-**Menjadi ini (ganti YOUR-USERNAME):**
+**Menjadi ini (ganti adhfry):**
+
 ```json
 "repository": {
   "type": "git",
-  "url": "https://github.com/YOUR-USERNAME/madura-lang.git"
+  "url": "https://github.com/adhfry/madura-lang.git"
 },
 "bugs": {
-  "url": "https://github.com/YOUR-USERNAME/madura-lang/issues"
+  "url": "https://github.com/adhfry/madura-lang/issues"
 },
-"homepage": "https://github.com/YOUR-USERNAME/madura-lang#readme"
+"homepage": "https://github.com/adhfry/madura-lang#readme"
 ```
 
 ---
@@ -43,14 +45,16 @@ Hanya ada **1 hal WAJIB** yang perlu diperbaiki sebelum publish.
 ## 📝 LANGKAH CEPAT PUBLISH (30 MENIT)
 
 ### Step 1: Fix package.json (2 menit)
+
 ```bash
 # Buka package.json
 # Edit baris 35, 38, 40
-# Ganti "your-username" dengan username GitHub Anda
+# Ganti "adhfry" dengan username GitHub Anda
 # Save
 ```
 
 ### Step 2: Test Lokal (10 menit)
+
 ```bash
 cd C:\MyData\madura-lang
 
@@ -69,6 +73,7 @@ madura test-simple.mdr
 ```
 
 **Expected Output untuk test-simple.mdr:**
+
 ```
 Hello World!
 10
@@ -78,6 +83,7 @@ Hello World!
 ### Step 3: Create GitHub Repository (5 menit)
 
 **Di Browser:**
+
 1. Pergi ke https://github.com/new
 2. Repository name: `madura-lang`
 3. Description: `Bahasa pemrograman berbasis Bahasa Madura`
@@ -86,13 +92,14 @@ Hello World!
 6. Create repository
 
 **Di Terminal:**
+
 ```bash
 cd C:\MyData\madura-lang
 
 git init
 git add .
 git commit -m "Initial commit - Madura Lang v1.0.0"
-git remote add origin https://github.com/YOUR-USERNAME/madura-lang.git
+git remote add origin https://github.com/adhfry/madura-lang.git
 git branch -M main
 git push -u origin main
 git tag v1.0.0
@@ -102,17 +109,20 @@ git push --tags
 ### Step 4: Publish ke NPM (5 menit)
 
 **Check availability:**
+
 ```bash
 npm search madura-lang
 ```
 
 **Login (jika belum):**
+
 ```bash
 npm login
 # Masukkan username, password, email
 ```
 
 **Publish:**
+
 ```bash
 npm publish
 ```
@@ -144,6 +154,7 @@ node pre-publish-check.js
 ```
 
 Script ini akan check:
+
 - ✅ Semua file core ada
 - ✅ Package.json configured
 - ✅ Dependencies installed
@@ -155,6 +166,7 @@ Script ini akan check:
 ## 📊 APA YANG SUDAH SELESAI? (✅ 95%)
 
 ### ✅ Code Implementation (100%)
+
 - [x] Grammar PEG.js lengkap (40+ keywords)
 - [x] Interpreter dengan scope management
 - [x] CLI dengan help & version
@@ -162,6 +174,7 @@ Script ini akan check:
 - [x] All features implemented
 
 ### ✅ Documentation (100%)
+
 - [x] README.md (6000+ words)
 - [x] QUICKSTART.md
 - [x] API.md
@@ -172,17 +185,20 @@ Script ini akan check:
 - [x] 10+ documentation files
 
 ### ✅ Examples (100%)
+
 - [x] 6 contoh program lengkap
 - [x] Covers all features
 - [x] Working & tested
 
 ### ✅ Configuration (100%)
+
 - [x] package.json configured
 - [x] .gitignore
 - [x] .npmignore
 - [x] Dependencies listed
 
 ### ⚠️ Package Preparation (90%)
+
 - [x] Name available (probably)
 - [x] Version set (1.0.0)
 - [x] Files array configured
@@ -195,9 +211,10 @@ Script ini akan check:
 Jika `npm search madura-lang` menunjukkan package sudah ada:
 
 ### Option 1: Scoped Package (Recommended)
+
 ```json
 // Di package.json
-"name": "@your-username/madura-lang"
+"name": "@adhfry/madura-lang"
 ```
 
 ```bash
@@ -205,7 +222,9 @@ npm publish --access public
 ```
 
 ### Option 2: Nama Alternatif
+
 Ganti name di package.json menjadi:
+
 - `madura-language`
 - `bahasa-madura`
 - `lang-madura`
@@ -239,6 +258,7 @@ Ikuti 5 langkah di atas. Total waktu: **30 menit**.
 ### Belum yakin? 🤔
 
 Test dulu dengan:
+
 ```bash
 npm pack --dry-run
 ```
@@ -250,18 +270,23 @@ Ini akan show file apa saja yang akan di-publish tanpa actually publish.
 ## 📞 TROUBLESHOOTING
 
 ### "Package name already exists"
+
 → Gunakan scoped package atau nama alternatif
 
 ### "You must verify your email"
+
 → Check email dari NPM, click verify link
 
 ### "You do not have permission to publish"
+
 → Pastikan sudah login: `npm logout` lalu `npm login`
 
 ### "Grammar file not found"
+
 → Pastikan file structure benar, run dari root directory
 
 ### Tests gagal
+
 → Check error message, fix, test lagi
 
 ---
@@ -269,12 +294,14 @@ Ini akan show file apa saja yang akan di-publish tanpa actually publish.
 ## 🎊 SETELAH PUBLISH
 
 ### Verifikasi
+
 1. Cek https://npmjs.com/package/madura-lang
 2. README tampil dengan benar
 3. Install global: `npm install -g madura-lang`
 4. Test: `madura --version`
 
 ### Share!
+
 1. Twitter/X
 2. Reddit r/ProgrammingLanguages
 3. Dev.to
@@ -283,6 +310,7 @@ Ini akan show file apa saja yang akan di-publish tanpa actually publish.
 6. Indonesian developer communities
 
 ### Marketing
+
 1. Write blog post
 2. Create tutorial video
 3. Submit to awesome-lists
@@ -293,11 +321,13 @@ Ini akan show file apa saja yang akan di-publish tanpa actually publish.
 ## 📈 SETELAH PUBLISH - MAINTENANCE
 
 ### Monitor
+
 - GitHub Issues untuk bug reports
 - NPM download stats
 - User feedback
 
 ### Update
+
 - Fix bugs promptly
 - Plan v1.1 features
 - Improve documentation
@@ -308,6 +338,7 @@ Ini akan show file apa saja yang akan di-publish tanpa actually publish.
 ## 🏆 ACHIEVEMENT UNLOCKED!
 
 Anda berhasil membuat:
+
 - ✅ Complete programming language
 - ✅ Full interpreter
 - ✅ CLI tool
@@ -326,6 +357,7 @@ Anda berhasil membuat:
 **Waktu untuk 100%:** 30 menit
 
 **Yang harus dilakukan:**
+
 1. Update repository URLs (2 min)
 2. Test lokal (10 min)
 3. Create GitHub repo (5 min)
@@ -356,7 +388,7 @@ Anda berhasil membuat:
 **RIGHT NOW:**
 
 ```bash
-# 1. Edit package.json (ganti your-username)
+# 1. Edit package.json (ganti adhfry)
 code package.json
 
 # 2. Run pre-publish check
@@ -380,8 +412,8 @@ npm publish
 
 **Madura Lang v1.0.0** - Ready to change the world! 🌟
 
-*Ngoding pake basa Madura!* 🌴🚀
+_Ngoding pake basa Madura!_ 🌴🚀
 
 ---
 
-*Created with ❤️ by Ahda Firly Barori*
+_Created with ❤️ by Ahda Firly Barori_
