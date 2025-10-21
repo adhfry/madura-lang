@@ -1,0 +1,42 @@
+// Game Sederhana: Tebak Angka
+
+nyetak "=== GAME TEBAK ANGKA ==="
+nyetak "Sistem akan pilih angka 1-10"
+
+// Simulasi random dengan modulo (untuk demo)
+tetep angkaRahasia = 7
+
+// Tebakan player
+badha tebakan = [3, 7, 5, 9, 7]
+badha score = 0
+badha percobaan = 0
+
+nyetak "\nMulai menebak..."
+
+jijji'i (badha guess dhari tebakan) {
+  percobaan = percobaan + 1
+  nyetak "\nPercobaan ke-" + percobaan + ": " + guess
+  
+  mon (guess paddhang angkaRahasia) {
+    nyetak "BENAR! Sampeyan ketemu angkanya!"
+    score = score + 10
+    ambu
+  } tape mon (guess korang dhari angkaRahasia) {
+    nyetak "Terlalu kecil! Coba lagi."
+  } tape {
+    nyetak "Terlalu besar! Coba lagi."
+  }
+}
+
+nyetak "\n--- HASIL AKHIR ---"
+nyetak "Angka rahasia: " + angkaRahasia
+nyetak "Total percobaan: " + percobaan
+nyetak "Score: " + score
+
+mon (score lebbi dhari 0) {
+  nyetak "Status: MENANG! 🎉"
+} tape {
+  nyetak "Status: Kalah, coba lagi!"
+}
+
+nyetak "\n=== Game Rampong ==="

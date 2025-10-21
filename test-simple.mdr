@@ -1,0 +1,10 @@
+// Test Simple
+
+nyetak "Hello World!"
+
+badha x = 10
+nyetak x
+
+badha y = 20
+badha z = x + y
+nyetak z

@@ -1,0 +1,8 @@
+contoh.mdr
+.git
+.gitignore
+*.log
+test/
+examples/
+.vscode/
+.idea/

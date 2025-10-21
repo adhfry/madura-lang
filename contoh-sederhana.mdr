@@ -1,0 +1,35 @@
+// Contoh Program Sederhana Madura Lang
+
+nyetak "=== Hello World ==="
+
+// Variabel
+badha nama = "Budi"
+badha umur = 20
+
+nyetak "Jeneng: " + nama
+nyetak "Umur: " + umur
+
+// Kondisional
+mon (umur lebbi dhari 17) {
+  nyetak nama + " adalah dewasa"
+} tape {
+  nyetak nama + " masih anak-anak"
+}
+
+// Fungsi sederhana
+angguy sapa(jeneng) {
+  pabeli "Halo, " + jeneng + "!"
+}
+
+badha pesan = sapa("Ahmad")
+nyetak pesan
+
+// Array
+badha hobi = ["membaca", "ngoding", "gaming"]
+
+nyetak "\nHobi:"
+jijji'i (badha h dhari hobi) {
+  nyetak "- " + h
+}
+
+nyetak "\nProgram rampong!"

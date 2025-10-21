@@ -1,0 +1,214 @@
+// ===================================
+// CONTOH PROGRAM MADURA LANG
+// ===================================
+
+nyetak "=== Mulai Uji Coba Bahasa Madura ==="
+
+// --- 1. VARIABEL & TIPE DATA ---
+nyetak "\n1. Variabel & Tipe Data:"
+
+badha umur = 25
+tetep taonLahir = 1999
+ngangguy nama = "Ahmad"
+
+nyetak "Nama: " + nama
+nyetak "Umur: " + umur
+nyetak "Taon Lahir: " + taonLahir
+
+// --- 2. KONDISIONAL ---
+nyetak "\n2. Kondisional (if-else):"
+
+badha nilai = 85
+
+mon (nilai lebbi dhari 90) {
+  nyetak "Nilai A - Luar Biasa!"
+} tape mon (nilai lebbi dhari 75) {
+  nyetak "Nilai B - Bagus!"
+} tape mon (nilai lebbi dhari 60) {
+  nyetak "Nilai C - Cukup"
+} tape {
+  nyetak "Nilai D - Kurang"
+}
+
+// --- 3. OPERATOR LOGIKA ---
+nyetak "\n3. Operator Logika:"
+
+badha adalahDewasa = umur lebbi dhari 17
+badha punyaNama = nama ta' paddhang ""
+
+mon (adalahDewasa sareng punyaNama) {
+  nyetak "Dewasa dan punya nama"
+}
+
+// --- 4. ARRAY ---
+nyetak "\n4. Array:"
+
+badha buah = ["mangga", "rambutan", "durian", "salak"]
+nyetak "Buah pertama: " + buah[0]
+nyetak "Buah kedua: " + buah[1]
+
+// --- 5. OBJECT ---
+nyetak "\n5. Object:"
+
+badha biodata = {
+  jeneng: "Ahmad",
+  asal: "Sumenep",
+  pekerjaan: "Developer",
+  umur: umur,
+  menikah: sala
+}
+
+nyetak "Nama: " + biodata.jeneng
+nyetak "Asal: " + biodata.asal
+nyetak "Pekerjaan: " + biodata.pekerjaan
+
+// --- 6. FUNGSI ---
+nyetak "\n6. Fungsi:"
+
+angguy tambah(a, b) {
+  pabeli a + b
+}
+
+angguy kali(a, b) {
+  pabeli a * b
+}
+
+badha hasil1 = tambah(10, 5)
+badha hasil2 = kali(7, 3)
+
+nyetak "10 + 5 = " + hasil1
+nyetak "7 x 3 = " + hasil2
+
+// --- 7. FAKTORIAL (REKURSIF) ---
+nyetak "\n7. Fungsi Rekursif (Faktorial):"
+
+angguy faktorial(n) {
+  mon (n korang dhari 2) {
+    pabeli 1
+  }
+  pabeli n * faktorial(n - 1)
+}
+
+badha angka = 5
+nyetak "Faktorial " + angka + " = " + faktorial(angka)
+
+// --- 8. WHILE LOOP ---
+nyetak "\n8. While Loop:"
+
+badha i = 1
+saterossa (i korang dhari 6) {
+  nyetak "Hitungan: " + i
+  i = i + 1
+}
+
+// --- 9. FOR LOOP ---
+nyetak "\n9. For Loop:"
+
+bitong (badha j = 1; j korang dhari 4; j = j + 1) {
+  nyetak "For loop ke-" + j
+}
+
+// --- 10. FOR-OF LOOP ---
+nyetak "\n10. For-Of Loop (Array):"
+
+badha angkaList = [10, 20, 30, 40, 50]
+jijji'i (badha num dhari angkaList) {
+  nyetak "Angka: " + num
+}
+
+// --- 11. SWITCH CASE ---
+nyetak "\n11. Switch Case:"
+
+badha hari = 3
+
+gante (hari) {
+  bila 1:
+    nyetak "Senin"
+    ambu
+  bila 2:
+    nyetak "Selasa"
+    ambu
+  bila 3:
+    nyetak "Rabu"
+    ambu
+  bila 4:
+    nyetak "Kamis"
+    ambu
+  bila 5:
+    nyetak "Jumat"
+    ambu
+  biasana:
+    nyetak "Weekend!"
+}
+
+// --- 12. BREAK & CONTINUE ---
+nyetak "\n12. Break & Continue:"
+
+badha k = 0
+saterossa (k korang dhari 10) {
+  k = k + 1
+  
+  mon (k paddhang 5) {
+    terros
+  }
+  
+  mon (k lebbi dhari 7) {
+    ambu
+  }
+  
+  nyetak "K = " + k
+}
+
+// --- 13. TRY-CATCH ---
+nyetak "\n13. Try-Catch-Finally:"
+
+coba {
+  nyetak "Mencoba operasi..."
+  badha hasil = 100 / 10
+  nyetak "Hasil: " + hasil
+} tangkep (error) {
+  nyetak "Kasalahan: " + error
+} pokokna {
+  nyetak "Operasi selesai (finally)"
+}
+
+// --- 14. CEK BILANGAN PRIMA ---
+nyetak "\n14. Cek Bilangan Prima:"
+
+angguy isPrima(num) {
+  mon (num korang dhari 2) {
+    pabeli sala
+  }
+  
+  badha pembagi = 2
+  saterossa (pembagi * pembagi korang dhari num tabe pembagi * pembagi paddhang num) {
+    mon (num % pembagi paddhang 0) {
+      pabeli sala
+    }
+    pembagi = pembagi + 1
+  }
+  
+  pabeli bhendher
+}
+
+badha cekAngka = 17
+mon (isPrima(cekAngka)) {
+  nyetak cekAngka + " adalah bilangan prima"
+} tape {
+  nyetak cekAngka + " bukan bilangan prima"
+}
+
+// --- 15. FIBONACCI ---
+nyetak "\n15. Fibonacci:"
+
+angguy fibonacci(n) {
+  mon (n korang dhari 2) {
+    pabeli n
+  }
+  pabeli fibonacci(n - 1) + fibonacci(n - 2)
+}
+
+nyetak "Fibonacci ke-10: " + fibonacci(10)
+
+nyetak "\n=== Program Rampong (Selesai) ==="
+

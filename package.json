@@ -1,0 +1,55 @@
+{
+  "name": "madura-lang",
+  "version": "1.0.0",
+  "description": "Bahasa pemrograman esoterik berbasis Bahasa Madura - Ngoding pake basa Madura!",
+  "main": "cli.js",
+  "type": "module",
+  "bin": {
+    "madura-cli": "./cli.js",
+    "madura": "./cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js contoh.mdr",
+    "start": "node cli.js contoh.mdr"
+  },
+  "keywords": [
+    "madura",
+    "esolang",
+    "esoteric-language",
+    "programming-language",
+    "medhuro",
+    "sumenep",
+    "bangkalan",
+    "pamekasan",
+    "sampang",
+    "madura-language",
+    "indonesian",
+    "regional-language",
+    "bahasa-daerah",
+    "interpreter"
+  ],
+  "author": "Ahda Firly Barori",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adhfry/madura-lang.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adhfry/madura-lang/issues"
+  },
+  "homepage": "https://github.com/adhfry/madura-lang#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "cli.js",
+    "interpreter.js",
+    "madura.pegjs",
+    "kamus.txt",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "pegjs": "^0.10.0"
+  }
+}

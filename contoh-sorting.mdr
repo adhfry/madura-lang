@@ -1,0 +1,40 @@
+// Program Bubble Sort
+
+nyetak "=== BUBBLE SORT ALGORITHM ==="
+
+// Fungsi bubble sort
+angguy bubbleSort(arr) {
+  badha n = 5  // panjang array hardcoded untuk demo
+  
+  bitong (badha i = 0; i korang dhari n; i = i + 1) {
+    bitong (badha j = 0; j korang dhari n - i - 1; j = j + 1) {
+      mon (arr[j] lebbi dhari arr[j + 1]) {
+        // Swap
+        badha temp = arr[j]
+        arr[j] = arr[j + 1]
+        arr[j + 1] = temp
+      }
+    }
+  }
+  
+  pabeli arr
+}
+
+// Fungsi untuk print array
+angguy printArray(arr, label) {
+  nyetak label
+  jijji'i (badha item dhari arr) {
+    nyetak "  " + item
+  }
+}
+
+// Test sorting
+badha angka = [64, 34, 25, 12, 22]
+
+printArray(angka, "Array sebelum sorting:")
+
+badha sorted = bubbleSort(angka)
+
+printArray(sorted, "\nArray setelah sorting:")
+
+nyetak "\n=== Rampong ==="

@@ -1,0 +1,52 @@
+let = badha
+var = ngangguy
+const = tetep
+const (alt) = konce
+
+if = mon
+else = tape
+else if = tape mon
+switch = gante
+case = bila
+default = biasana
+default (alt) = laenna
+
+function = angguy
+parameter = pamasok
+parameter (alt) = sango
+return = pabeli
+console.log = nyetak
+console.log (alt) = pa'berri'en
+
+while = saterossa
+for = bitong
+for ... of = jijji'i
+break = ambu
+continue = terros
+
+true = bhendher
+false = sala
+null = kosong
+undefined = tade'
+string = tolesan
+number = nomer
+new = anyar
+
+=== paddhang Sama Persis.
+== pada bi Sama Dengan.
+!== ta' paddhang Tidak Sama Persis.
+!= ta' pada Tidak Sama.
+&& (AND) sareng Dan / Serta.
+|| (OR) tabe Atau
+! (NOT) tak Bukan (tak bhender -> !true)
+> lebbi dhari Lebih Dari
+< korang dhari Kurangi Dari
+
+try =  coba
+catch = tangkep
+finally = pokokna
+throw = ontallaghi
+import = kalak
+export = pakaloar
+
+di atas ini adalah kamusnya, tolong diingat

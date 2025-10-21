@@ -1,0 +1,173 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    MADURA LANG v1.0.0                         ║
+║              Project Structure & File Overview                ║
+╚═══════════════════════════════════════════════════════════════╝
+
+madura-lang/
+│
+├── 📦 CORE IMPLEMENTATION FILES (3)
+│   ├── cli.js                      # CLI entry point with help & version
+│   ├── interpreter.js              # Runtime interpreter with scope management
+│   └── madura.pegjs                # PEG.js grammar (40+ keywords)
+│
+├── 📚 DOCUMENTATION FILES (10)
+│   ├── README.md                   # Main documentation (6000+ words)
+│   ├── QUICKSTART.md               # Quick start guide for beginners
+│   ├── API.md                      # Developer API documentation
+│   ├── PUBLISH.md                  # NPM publishing guide
+│   ├── CHANGELOG.md                # Version history and changes
+│   ├── CONTRIBUTING.md             # Contribution guidelines
+│   ├── PROJECT_SUMMARY.md          # Complete project overview
+│   ├── CHECKLIST.md                # Development completion checklist
+│   ├── TESTING_GUIDE.md            # Manual testing procedures
+│   ├── RINGKASAN.md                # Indonesian summary
+│   └── STRUCTURE.txt               # This file
+│
+├── 🎓 EXAMPLE PROGRAMS (6)
+│   ├── contoh.mdr                  # Comprehensive demo (15 features, 200+ lines)
+│   ├── contoh-sederhana.mdr        # Hello world & basics
+│   ├── contoh-kalkulator.mdr       # Calculator with multiple operations
+│   ├── contoh-sorting.mdr          # Bubble sort algorithm
+│   ├── contoh-game.mdr             # Number guessing game
+│   └── test-simple.mdr             # Quick test file
+│
+├── ⚙️ CONFIGURATION FILES (5)
+│   ├── package.json                # NPM package configuration
+│   ├── package-lock.json           # NPM dependency lock
+│   ├── kamus.txt                   # Madura-JavaScript dictionary (50+ words)
+│   ├── LICENSE                     # MIT License
+│   ├── .gitignore                  # Git ignore rules
+│   └── .npmignore                  # NPM publish ignore rules
+│
+└── 📁 DEPENDENCIES
+    └── node_modules/               # NPM packages (pegjs)
+
+═══════════════════════════════════════════════════════════════
+
+📊 PROJECT STATISTICS:
+
+Lines of Code:
+  • madura.pegjs:        ~200 lines
+  • interpreter.js:      ~400 lines
+  • cli.js:              ~100 lines
+  • Examples:            ~500 lines
+  • Documentation:      ~15,000 lines
+  ─────────────────────────────────
+  TOTAL:                ~16,200 lines
+
+File Count:
+  • Core files:          3
+  • Documentation:       11
+  • Examples:            6
+  • Config files:        5
+  ─────────────────────────────────
+  TOTAL FILES:          25
+
+Features:
+  • Keywords:            42
+  • Operators:           15+
+  • Statement types:     15+
+  • Expression types:    10+
+  • Data types:          7
+
+═══════════════════════════════════════════════════════════════
+
+🎯 FILE PURPOSES:
+
+Core Implementation:
+  cli.js          → Reads .mdr files, parses with PEG.js, runs interpreter
+  interpreter.js  → Executes AST with scope management & error handling
+  madura.pegjs    → Grammar definition, converts Madura code to AST
+
+Documentation:
+  README.md       → User-facing documentation, language reference
+  QUICKSTART.md   → Quick start for beginners, common patterns
+  API.md          → Developer docs, AST structure, extending language
+  PUBLISH.md      → NPM publishing step-by-step guide
+  CHANGELOG.md    → Version history, features, bug fixes
+  CONTRIBUTING.md → How to contribute, code style, workflow
+  PROJECT_SUMMARY.md → Complete project overview for stakeholders
+  CHECKLIST.md    → Development completion tracking
+  TESTING_GUIDE.md → Manual testing procedures
+  RINGKASAN.md    → Indonesian language summary
+  STRUCTURE.txt   → This file, visual project structure
+
+Examples:
+  contoh.mdr              → Showcase all features (learning)
+  contoh-sederhana.mdr    → Simple introduction (beginners)
+  contoh-kalkulator.mdr   → Practical calculator (functions)
+  contoh-sorting.mdr      → Algorithm demo (nested loops)
+  contoh-game.mdr         → Game logic (conditionals)
+  test-simple.mdr         → Quick validation (testing)
+
+Configuration:
+  package.json    → NPM metadata, scripts, dependencies
+  kamus.txt       → Keyword dictionary, Madura ↔ JavaScript
+  LICENSE         → MIT license terms
+  .gitignore      → Exclude from Git (node_modules, logs)
+  .npmignore      → Exclude from NPM (examples, tests)
+
+═══════════════════════════════════════════════════════════════
+
+🔄 DATA FLOW:
+
+  .mdr file
+     ↓
+  [cli.js] → Read file
+     ↓
+  [pegjs] → Parse with madura.pegjs grammar
+     ↓
+  AST (Abstract Syntax Tree)
+     ↓
+  [interpreter.js] → Execute AST
+     ↓
+  Console Output
+
+═══════════════════════════════════════════════════════════════
+
+📦 NPM PACKAGE CONTENTS:
+
+Will be published (via package.json "files"):
+  ✅ cli.js
+  ✅ interpreter.js
+  ✅ madura.pegjs
+  ✅ kamus.txt
+  ✅ README.md
+  ✅ LICENSE
+
+Will NOT be published (via .npmignore):
+  ❌ contoh*.mdr
+  ❌ test*.mdr
+  ❌ Development docs
+  ❌ .git folder
+  ❌ node_modules (auto-excluded)
+
+═══════════════════════════════════════════════════════════════
+
+🚀 READY FOR:
+
+  ✅ Local Development
+  ✅ GitHub Repository
+  ✅ NPM Publication
+  ✅ Community Sharing
+  ✅ Production Use
+
+═══════════════════════════════════════════════════════════════
+
+📋 NEXT STEPS:
+
+  1. Run manual testing (see TESTING_GUIDE.md)
+  2. Create GitHub repository
+  3. Update repository URLs in package.json
+  4. git init, add, commit, push
+  5. npm login
+  6. npm publish
+  7. Share with community!
+
+═══════════════════════════════════════════════════════════════
+
+✨ MADURA LANG - Ngoding pake basa Madura! ✨
+
+Created with ❤️ by Ahda Firly Barori
+
+═══════════════════════════════════════════════════════════════

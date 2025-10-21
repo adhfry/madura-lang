@@ -1,0 +1,55 @@
+// Program Kalkulator Sederhana
+
+nyetak "=== KALKULATOR MADURA ==="
+
+// Fungsi operasi matematika
+angguy tambah(a, b) {
+  pabeli a + b
+}
+
+angguy kurang(a, b) {
+  pabeli a - b
+}
+
+angguy kali(a, b) {
+  pabeli a * b
+}
+
+angguy bagi(a, b) {
+  mon (b paddhang 0) {
+    pabeli "Error: Tak bisa dibagi 0!"
+  }
+  pabeli a / b
+}
+
+angguy pangkat(base, exp) {
+  mon (exp paddhang 0) {
+    pabeli 1
+  }
+  
+  badha hasil = 1
+  badha i = 0
+  
+  saterossa (i korang dhari exp) {
+    hasil = hasil * base
+    i = i + 1
+  }
+  
+  pabeli hasil
+}
+
+// Test operasi
+badha angka1 = 15
+badha angka2 = 3
+
+nyetak "\nAngka 1: " + angka1
+nyetak "Angka 2: " + angka2
+
+nyetak "\n--- Hasil Operasi ---"
+nyetak angka1 + " + " + angka2 + " = " + tambah(angka1, angka2)
+nyetak angka1 + " - " + angka2 + " = " + kurang(angka1, angka2)
+nyetak angka1 + " x " + angka2 + " = " + kali(angka1, angka2)
+nyetak angka1 + " / " + angka2 + " = " + bagi(angka1, angka2)
+nyetak angka2 + " ^ 4 = " + pangkat(angka2, 4)
+
+nyetak "\n=== Rampong ==="
