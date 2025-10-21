@@ -56,8 +56,8 @@ check('Author is set', () => pkg.author && pkg.author !== '');
 check('License is MIT', () => pkg.license === 'MIT');
 check('Main entry point is set', () => pkg.main === 'cli.js');
 check('Type is module', () => pkg.type === 'module');
-check('Bin commands configured', () => pkg.bin && pkg.bin.madura && pkg.bin['madura-cli']);
-check('Dependencies include pegjs', () => pkg.dependencies && pkg.dependencies.pegjs);
+check('Bin commands configured', () => !!(pkg.bin && pkg.bin.madura && pkg.bin['madura-cli']));
+check('Dependencies include pegjs', () => !!(pkg.dependencies && pkg.dependencies.pegjs));
 check('Files array configured', () => pkg.files && pkg.files.length > 0);
 
 check('Repository URL updated', () => {
